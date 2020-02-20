@@ -1,1 +1,1 @@
-Welcome to the guidebook wiki!
+Welcome to The Open Source Way project wiki!
