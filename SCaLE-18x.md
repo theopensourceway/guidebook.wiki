@@ -5,7 +5,7 @@ We're hosting a writing day for The Open Source Way 2.0 at SCaLE 18x on March 6,
 ## When and where
 
 We're co-located with SCaLE 18x at the Pasadena Convention Center.
-The TOSW writing day is happning on March 6 from 09:00 to 17:00 in Room 107.
+The TOSW writing day is happening on March 06 from 09:00 to 17:00 in Room 107.
 
 https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way
 
@@ -27,7 +27,7 @@ As they come live, we'll link to individual pieces.
 
 | Time slot   | Notes |
 | ----------- | ----- |
-| 10:00-11:00 |   |
+| 09:00-11:00 |   |
 | 11:00-12:00 |   |
 | 12:00-13:00 |   |
 | 13:00-14:00 | Lunch? |
