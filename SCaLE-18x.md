@@ -11,26 +11,25 @@ https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way
 
 ## What might I want to know in advance
 
-You can get familiar with the active git repo where the work is underway: https://github.com/theopensourceway/guidebook
+* We value having a community that is open, safe, and welcoming. Please read our [code of conduct](https://github.com/theopensourceway/guidebook/blob/master/CODE_OF_CONDUCT.md). Also see the [SCaLE anti harassment policy](https://www.socallinuxexpo.org/scale/18x/anti-harassment-policy), which includes phone numbers for emergency response.
 
-You can join our non-repo discussions via the web forum or direct email modes: https://lists.theopensourceway.org/archives/list/contrib@theopensourceway.org/
+* Get familiar with the active [git repo](https://github.com/theopensourceway/guidebook) where the work is underway.
 
-## Workshop materials
+* Check out the [issues](https://github.com/theopensourceway/guidebook/issues), and in particular the [editorial project board](https://github.com/theopensourceway/guidebook/projects/1).
 
-These materials are being worked on in the git repo:
+* Browse the preliminary [outline](https://github.com/theopensourceway/guidebook/blob/master/OUTLINE.adoc).
 
-https://github.com/theopensourceway/guidebook/issues/14
+* Join our non-repo discussions with the [web forums or direct email](https://lists.theopensourceway.org/archives/list/contrib@theopensourceway.org/
+).
 
-As they come live, we'll link to individual pieces. 
+* If you want to get involved early, we're planning workshop materials in [issue #14](https://github.com/theopensourceway/guidebook/issues/14).
+
+## What I might do
 
 ## Schedule
 
 | Time slot   | Notes |
 | ----------- | ----- |
-| 09:00-11:00 |   |
-| 11:00-12:00 |   |
-| 12:00-13:00 |   |
-| 13:00-14:00 | Lunch? |
-| 14:00-15:00 |   |
-| 15:00-16:00 |   |
-| 16:00-17:00 |   |
+| 09:00-12:30 |   |
+| 12:30-14:00 | Lunch break. We are not providing lunch, but everybody is welcome to join us on our lunch break. We don't know where we're going. Be in Room 107 by 12:30 if you want to join. |
+| 14:00-17:00 |   |
