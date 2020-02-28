@@ -6,6 +6,8 @@ We're hosting a writing day for The Open Source Way 2.0 at SCaLE 18x on March 6,
 
 We're co-located with SCaLE 18x at the Pasadena Convention Center.
 The TOSW writing day is happening on March 06 from 09:00 to 17:00 in Room 107.
+You can drop in any time to write, brainstorm, chat, or help in any way.
+We will periodically give a brief presentation to bring new folks up to speed.
 
 https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way
 
@@ -24,12 +26,30 @@ https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way
 
 * If you want to get involved early, we're planning workshop materials in [issue #14](https://github.com/theopensourceway/guidebook/issues/14).
 
-## What I might do
+## What might I do
+
+If you have 60-90 minutes and are comfortable writing on a topic (even a draft), we can work with you to find a section or topic and help you write.
+
+Otherwise, we have a number of activities that can be done by anyone in only 15-30 minutes:
+
+* Look over the [outline](https://github.com/theopensourceway/guidebook/blob/master/OUTLINE.adoc) to spot gaps and inconsistencies.
+
+* For designers, sketch draft layouts or graphics for the web site, logo, or other assets.
+
+* Work with one of our coordinators to brainstorm the topics and material you'd expect to be covered in a particular chapter or section.
+
+* Talk with us about the process we're using for community involvement in a non-software project.
+
+* Outline or write the [contributors file](https://github.com/theopensourceway/guidebook/blob/master/CONTRIBUTING.md).
+
+* Help us walk thru some vocabulary and terminology to build out a lexicon.
+
+* Work with us on the tooling to build the guidebook and the site.
 
 ## Schedule
 
 | Time slot   | Notes |
 | ----------- | ----- |
-| 09:00-12:30 |   |
+| 09:00-12:30 | Writing and   |
 | 12:30-14:00 | Lunch break. We are not providing lunch, but everybody is welcome to join us on our lunch break. We don't know where we're going. Be in Room 107 by 12:30 if you want to join. |
 | 14:00-17:00 |   |
