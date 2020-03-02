@@ -24,6 +24,8 @@ The writing day coordinators are [Karsten Wade](https://twitter.com/quaid),
 
 * Browse the preliminary [outline](https://github.com/theopensourceway/guidebook/blob/master/OUTLINE.adoc).
 
+* Have a glance at the [style guide](https://github.com/theopensourceway/guidebook/blob/master/toswstyleguide.adoc).
+
 * Join our non-repo discussions with the [web forums or direct email](https://lists.theopensourceway.org/archives/list/contrib@theopensourceway.org/
 ).
 
