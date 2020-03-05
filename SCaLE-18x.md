@@ -1,18 +1,20 @@
 # SCaLE writing day for The Open Source Way 2.0
 
-We're hosting a writing day for The Open Source Way 2.0 at SCaLE 18x on March 6, 2020.
+We're hosting [a writing day for The Open Source Way 2.0 at SCaLE 18x on March 6, 2020](https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way).
 
 ## When, where, and who
 
-We're co-located with SCaLE 18x at the Pasadena Convention Center.
+We're co-located [with SCaLE 18x at the Pasadena Convention Center](https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way).
 The TOSW writing day is happening on March 06 from 09:00 to 17:00 in Room 107.
 You can drop in any time to write, brainstorm, chat, or help in any way.
-We will periodically give a brief presentation to bring new folks up to speed.
+We'll have several project maintainers on-site to explain the work and help you get started. Another maintainer will be holding [virtual office hours](https://meet.google.com/bxi-sndr-dfm?hs=122) for anyone seeking deeper brainstorming, outlining, or writing assistance.
 
-https://www.socallinuxexpo.org/scale/18x/presentations/hands-open-source-way
+We'll periodically deliver brief presentation to bring new folks up to speed.
 
 The writing day coordinators are [Karsten Wade](https://twitter.com/quaid),
 [Shaun McCance](https://twitter.com/shaunm), and [Bryan Behrenshausen](https://twitter.com/semioticrobotic).
+
+You can [connect with Bryan remotely](https://meet.google.com/bxi-sndr-dfm?hs=122)—regardless of whether you're on-site or not!
 
 ## What might I want to know in advance
 
