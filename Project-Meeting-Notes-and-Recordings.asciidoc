@@ -1,0 +1,23 @@
+_**Status:** These meetings are recorded as large video files, which we need to find a reasonable hosting solution for. This is being worked on in https://github.com/theopensourceway/guidebook/issues/57[issue #57]._
+
+## 06 February 2020
+
+First open meeting, discussion of project tooling. Report out on FOSDEM BoF, updates to the outline, and other input that informs our project workflow.
+
+https://bluejeans.com/s/zUfmt[52:07 meeting]
+
+## 13 February 2020
+
+Discussion on how to use GitHub Projects to create an editorial workflow in a Kanboard-style.
+
+https://bluejeans.com/s/aoXIB[25:29 meeting]
+
+## 20 February 2020
+
+## 27 February 2020
+
+## 12 March 2020
+
+## 19 March 2020
+
+## 26 March 2020
