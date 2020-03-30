@@ -12,15 +12,15 @@ https://github.com/theopensourceway/guidebook/blob/master/OUTLINE.adoc
 
 What chapter(s) are you interested in writing?
 
-You can express your interest in writing a chapter, ask questions, and share ideas including your initial outline in the issue that is associated with the chapter. Take a look in the "To Assign" column to find the issues, which are tagged by section:
+You can express your interest in writing a chapter, ask questions, and share ideas including your initial outline by commenting on the issue that is associated with the chapter. Take a look in the "To Assign" column to find the issues, which are tagged by section of the guide:
 
 https://github.com/theopensourceway/guidebook/projects/1
 
-For bringing your general interest and broader discussions, our contributor forum/mailing list is the perfect place:
+For your general interest and broader discussions, our contributor forum/mailing list is the perfect place:
 
 https://lists.theopensourceway.org/archives/list/contrib@theopensourceway.org/
 
-The Editorial Team would like to hear about your interest and see your initial chapter outline by 07 April, with an eye toward a December 2020 guide release.
+The Editorial Team would like to hear about your interest (via issue and/or mailing list) and see your initial chapter outline by 07 April, with an eye toward a December 2020 guide release.
 
 https://github.com/theopensourceway/guidebook/wiki/2.0-Release-Schedule
 
