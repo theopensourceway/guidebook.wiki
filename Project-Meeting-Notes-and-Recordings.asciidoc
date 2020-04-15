@@ -1,4 +1,4 @@
-_**Status:** These meetings are recorded as large video files, which we need to find a reasonable hosting solution for. This is being worked on in https://github.com/theopensourceway/guidebook/issues/57[issue #57]._
+These meetings are https://www.youtube.com/channel/UCteN4FYZHdpjbDgmtv3WSSQ/[recorded as large video files]. We do not keep notes or minutes during the meeting, instead working live with the Kanban-style project boards or take topics "to paper", that is, discuss on the mailing list.
 
 ## 06 February 2020
 
@@ -49,3 +49,9 @@ https://www.youtube.com/watch?v=i87cHVFpJNc[22:50 video meeting]
 Worked the https://github.com/theopensourceway/guidebook/projects[project boards], with editorial, tooling, and so forth discussions.
 
 https://www.youtube.com/watch?v=3wRoPKR6Tuc[21:51 video meeting]
+
+## 09 April 2020
+
+Discussed extending "initial chapter outline" deadline to end of April; mailing list discussion needed. Met new community member and discussed through more about how the git repo tooling interacts with the drive-to-publish mentality.
+
+https://youtu.be/oOV-wvTwBgA[23:15 video meeting]
