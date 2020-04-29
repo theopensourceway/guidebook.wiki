@@ -1,8 +1,8 @@
 = Production schedule for 2.0 release set for 01 Dec 2020
 
-* Apr 07: Initial chapter outlines due
-* May 08: First drafts due
-* Jun 01: Interviews begin for stories informed by first drafts
+* May 01: Initial chapter outlines due
+* Jun 05: First drafts due
+* Jun 18: Interviews begin for stories informed by first drafts
 * Jul 01: First drafts returned to authors
 * Sep 01: Final chapters and interview transcripts due
 * Oct 01: Final content freeze
