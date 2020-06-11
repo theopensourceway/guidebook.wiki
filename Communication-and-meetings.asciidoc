@@ -4,7 +4,7 @@ This page details processes for how, where, and when folks in the project commun
 
 The project team meets weekly on video conference. All are welcome. The video is recorded and posted on the https://github.com/theopensourceway/guidebook/wiki/Project-Meeting-Notes-and-Recordings[wiki page for meeting notes]. Discussions follow the project's https://github.com/theopensourceway/guidebook/blob/master/CODE_OF_CONDUCT.md[Code of Conduct].
 
-Thursday 18:30 UTC (11:30 PDT)
+Thursday 18:30 UTC (11:30 PDT) (https://calendar.google.com/event?action=TEMPLATE&tmeid=MWVqazVmNGlnNDJvYmh1cGluM3NkZGhmMzlfMjAyMDA2MTFUMTgzMDAwWiBrd2FkZUByZWRoYXQuY29t&tmsrc=kwade%40redhat.com&scp=ALL[meeting link])
 
 https://meet.google.com/yzs-hpgb-iwf
 
