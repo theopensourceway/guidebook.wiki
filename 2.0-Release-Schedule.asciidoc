@@ -1,13 +1,10 @@
-= Production schedule for 2.0 release set for 01 Dec 2020
+= Production schedule for 2.0 release set for 18 Dec 2020
 
-* May 01: Initial chapter outlines due
-* Jun 05: First drafts due
-* Jun 18: Interviews begin for stories informed by first drafts
-* Jul 01: First drafts returned to authors
-* Sep 01: Final chapters and interview transcripts due
-* Oct 01: Final content freeze
-* Nov 01: Begin guidebook construction and marketing preparation
-* Dec 01: Book release
+* Oct 15: Begin guidebook construction and marketing preparation
+* Oct 21: Preview guide (1.99) released
+* Nov 24: 2.0 chapters due
+* Nov 30 - Dec 15: Edit and complete
+* Dec 18: Book release
 
 = Explanation of terms in schedule
 
